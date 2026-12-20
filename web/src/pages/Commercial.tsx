@@ -8,7 +8,7 @@ export default function CommercialPage() {
     <>
       <Seo
         title="Commercial Property Maintenance | Manchester Property Maintenance"
-        desc={`Planned and reactive commercial property maintenance for offices, shops and shared buildings across the UK. Fully insured. Free quotes. Call ${PHONE}.`}
+        desc={`Planned and reactive commercial property maintenance for offices, shops and shared buildings across Greater Manchester. Fully insured. Free quotes. Call ${PHONE}.`}
         path="/commercial"
         schema={[SCHEMA_BIZ]}
       />

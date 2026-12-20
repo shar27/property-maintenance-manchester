@@ -8,7 +8,7 @@ export default function AreasPage() {
     <>
       <Seo
         title="Areas We Cover | Manchester Property Maintenance"
-        desc={`Property repairs, maintenance and landlord services across the UK. Find your town or city, or call ${PHONE} to check we cover you.`}
+        desc={`Property repairs, maintenance and landlord services across Greater Manchester. Find your town or city, or call ${PHONE} to check we cover you.`}
         path="/areas/"
         schema={[SCHEMA_BIZ]}
       />
@@ -16,7 +16,7 @@ export default function AreasPage() {
         <div className="wrap">
           <Crumbs><Home /> / Areas</Crumbs>
           <h1>Areas we cover</h1>
-          <p className="lead">We work across the UK. These pages give local detail for the towns and cities we’re asked about most. If yours isn’t listed, ask. We may still be able to help.</p>
+          <p className="lead">We cover Greater Manchester. These pages give local detail for the towns and cities we’re asked about most. If yours isn’t listed, ask. We may still be able to help.</p>
           <div className="cta-row" style={{ marginTop: "1.5rem" }}>
             <Link className="btn btn-primary" to="/#quote">Get a free quote</Link>
             <CallButton />
