@@ -8,45 +8,45 @@ The old site (React/CRA, `propertymaintenancemanchester.co.uk`) already ranks. T
 - `web/public/_redirects` 301s `/<town>-handyman` -> `/<town>-property-maintenance` and `/thankyou` -> `/thank-you`.
 - Leads: the quote form goes to the SAME admin portal as the other sites (`/api/leads/intake`), tagged `Via propertymaintenancemanchester.co.uk` in the lead's note. No second portal.
 
-## Still to do before launch (otherwise these old URLs 404 and lose rankings)
+## Old town pages (all now exist, with locally-specific text: proofread facts before launch)
 Old URLs that need a page in `web/src/data/towns.json` (slug = URL minus `-property-maintenance`), written with real, true local facts:
-- [ ] /altrincham-property-maintenance
-- [ ] /ashton-under-lyne-property-maintenance
-- [ ] /audenshaw-property-maintenance
-- [ ] /burnage-property-maintenance
-- [ ] /bury-central-property-maintenance
-- [ ] /cheadle-property-maintenance
-- [ ] /chorlton-property-maintenance
-- [ ] /deansgate-property-maintenance
-- [ ] /didbsury-property-maintenance
-- [ ] /droylsden-property-maintenance
-- [ ] /eccles-property-maintenance
-- [ ] /fallowfield-property-maintenance
-- [ ] /farnworth-property-maintenance
-- [ ] /gorton-property-maintenance
-- [ ] /harpurhey-property-maintenance
-- [ ] /hulme-property-maintenance
-- [ ] /hyde-property-maintenance
-- [ ] /leigh-property-maintenance
-- [ ] /littleborough-property-maintenance
-- [ ] /longsight-property-maintenance
-- [ ] /middleton-property-maintenance
-- [ ] /moss-side-property-maintenance
-- [ ] /moston-property-maintenance
-- [ ] /openshaw-property-maintenance
-- [ ] /pendlebury-property-maintenance
-- [ ] /prestwich-property-maintenance
-- [ ] /radcliffe-property-maintenance
-- [ ] /rusholme-property-maintenance
-- [ ] /sale-property-maintenance
-- [ ] /shaw-property-maintenance
-- [ ] /stretford-property-maintenance
-- [ ] /swinton-property-maintenance
-- [ ] /tottington-property-maintenance
-- [ ] /urmston-property-maintenance
-- [ ] /whalley-range-property-maintenance
-- [ ] /whitefield-property-maintenance
-- [ ] /wythenshawe-property-maintenance
+- [x] /altrincham-property-maintenance
+- [x] /ashton-under-lyne-property-maintenance
+- [x] /audenshaw-property-maintenance
+- [x] /burnage-property-maintenance
+- [x] /bury-central-property-maintenance
+- [x] /cheadle-property-maintenance
+- [x] /chorlton-property-maintenance
+- [x] /deansgate-property-maintenance
+- [x] /didbsury-property-maintenance
+- [x] /droylsden-property-maintenance
+- [x] /eccles-property-maintenance
+- [x] /fallowfield-property-maintenance
+- [x] /farnworth-property-maintenance
+- [x] /gorton-property-maintenance
+- [x] /harpurhey-property-maintenance
+- [x] /hulme-property-maintenance
+- [x] /hyde-property-maintenance
+- [x] /leigh-property-maintenance
+- [x] /littleborough-property-maintenance
+- [x] /longsight-property-maintenance
+- [x] /middleton-property-maintenance
+- [x] /moss-side-property-maintenance
+- [x] /moston-property-maintenance
+- [x] /openshaw-property-maintenance
+- [x] /pendlebury-property-maintenance
+- [x] /prestwich-property-maintenance
+- [x] /radcliffe-property-maintenance
+- [x] /rusholme-property-maintenance
+- [x] /sale-property-maintenance
+- [x] /shaw-property-maintenance
+- [x] /stretford-property-maintenance
+- [x] /swinton-property-maintenance
+- [x] /tottington-property-maintenance
+- [x] /urmston-property-maintenance
+- [x] /whalley-range-property-maintenance
+- [x] /whitefield-property-maintenance
+- [x] /wythenshawe-property-maintenance
 
 Already have a town entry (10): /bolton-property-maintenance, /bury-property-maintenance, /manchester-property-maintenance, /oldham-property-maintenance, /rochdale-property-maintenance, /salford-property-maintenance, /stockport-property-maintenance, /tameside-property-maintenance, /trafford-property-maintenance, /wigan-property-maintenance
 
