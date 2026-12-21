@@ -1,5 +1,5 @@
 # Old Manchester site URLs (/<town>-handyman) now point at the matching property maintenance page
 /thankyou /thank-you 301
 /chorlton-handyman /chorlton-property-maintenance 301
-/manchester-city-centre-handyman /manchester-city-centre-property-maintenance 301
+/manchester-city-centre-handyman /manchester-property-maintenance 301
 /salford-handyman /salford-property-maintenance 301

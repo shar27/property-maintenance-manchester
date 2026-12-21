@@ -9,7 +9,7 @@ The old site (React/CRA, `propertymaintenancemanchester.co.uk`) already ranks. T
 - Leads: the quote form goes to the SAME admin portal as the other sites (`/api/leads/intake`), tagged `Via propertymaintenancemanchester.co.uk` in the lead's note. No second portal.
 
 ## Old town pages (all now exist, with locally-specific text: proofread facts before launch)
-Old URLs that need a page in `web/src/data/towns.json` (slug = URL minus `-property-maintenance`), written with real, true local facts:
+
 - [x] /altrincham-property-maintenance
 - [x] /ashton-under-lyne-property-maintenance
 - [x] /audenshaw-property-maintenance
@@ -51,3 +51,6 @@ Old URLs that need a page in `web/src/data/towns.json` (slug = URL minus `-prope
 Already have a town entry (10): /bolton-property-maintenance, /bury-property-maintenance, /manchester-property-maintenance, /oldham-property-maintenance, /rochdale-property-maintenance, /salford-property-maintenance, /stockport-property-maintenance, /tameside-property-maintenance, /trafford-property-maintenance, /wigan-property-maintenance
 
 Also: the old `/landlords` and `/commercial` URLs exist in the new site. Rewrite page titles so the Home page targets "property maintenance Manchester" (the template's home leads with inspection reports; change `Home.tsx` title/H1/description), set `TOP_TOWNS` and `NAV`, and replace Swift-specific copy, the Swift company number in `Misc.tsx` and the Manchester contact details. Keep the old meta description wording about Manchester and Liverpool. After launch submit the sitemap in Search Console and compare indexed URLs with the list above.
+
+## Town list trimmed
+`towns.json` holds only the 47 Greater Manchester areas the old site covered (the template's national towns were removed: they were not served from Manchester and would read as doorway pages). Add a new area only when it is genuinely served.
