@@ -2,6 +2,7 @@ import type { ReactElement } from "react";
 import { INSPECT_PAGES, POSTS, TOWNS, townPath } from "./content";
 import { BlogIndexPage, BlogPostPage } from "./pages/Blog";
 import AreasPage from "./pages/Areas";
+import BookingPage from "./pages/Booking";
 import { CityPage } from "./pages/City";
 import CommercialPage from "./pages/Commercial";
 import HomePage from "./pages/Home";
@@ -19,6 +20,7 @@ export interface AppRoute {
 
 export const routes: AppRoute[] = [
   { url: "/", element: <HomePage /> },
+  { url: "/booking", element: <BookingPage /> },
   { url: "/landlords", element: <LandlordsPage /> },
   { url: "/commercial", element: <CommercialPage /> },
   { url: "/privacy", element: <PrivacyPage /> },

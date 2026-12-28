@@ -43,6 +43,7 @@ export const TOP_TOWNS = ["manchester", "salford", "stockport", "bolton", "bury"
 
 export const NAV: [to: string, label: string][] = [
   ["/#services", "Services"],
+  ["/booking", "Book online"],
   ["/landlords", "Landlords"],
   ["/commercial", "Commercial"],
   ["/areas/", "Areas"],

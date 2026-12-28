@@ -3,6 +3,7 @@ import { Link, useLocation } from "react-router";
 import { BOOK, EMAIL, NAV, PHONE, TEL } from "../content";
 import { saveConsent, savedConsent, trackCall } from "../analytics";
 import { Icon, LogoMark } from "./Icon";
+import { BookingWidget } from "./BookingWidget";
 
 function Brand() {
   return (
@@ -242,6 +243,7 @@ export function Layout({ children }: { children: ReactNode }) {
           Book now
         </Link>
       </div>
+      <BookingWidget pathname={pathname} />
       <ConsentBanner show={bannerOpen} onChoose={choose} />
     </>
   );
