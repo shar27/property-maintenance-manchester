@@ -14,8 +14,19 @@ export function BookingWidget({ pathname }: { pathname: string }) {
       .then((c: { enabled?: boolean }) => setEnabled(c.enabled === true))
       .catch(() => {});
   }, []);
+  const [formInView, setFormInView] = useState(false);
+  // While the page's own booking form (#book) is on screen, the floating button would only get in the way.
+  useEffect(() => {
+    setFormInView(false);
+    const form = document.getElementById("book");
+    if (!form) return;
+    const watch = new IntersectionObserver(([e]) => setFormInView(e.isIntersecting));
+    // The hero starts just below the fold on phones, so count the whole top section.
+    watch.observe(form.closest("section") ?? form);
+    return () => watch.disconnect();
+  }, [pathname]);
   useEffect(() => setOpen(false), [pathname]);
-  if (!enabled || pathname === "/booking") return null;
+  if (!enabled || pathname === "/booking" || (formInView && !open)) return null;
 
   return (
     <div className="booker">

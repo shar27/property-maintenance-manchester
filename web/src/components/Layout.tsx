@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { Link, useLocation } from "react-router";
-import { BOOK, EMAIL, NAV, PHONE, TEL } from "../content";
+import { EMAIL, NAV, PHONE, TEL } from "../content";
 import { saveConsent, savedConsent, trackCall } from "../analytics";
 import { Icon, LogoMark } from "./Icon";
 import { BookingWidget } from "./BookingWidget";
@@ -62,8 +62,8 @@ function Header({ pathname }: { pathname: string }) {
               ))}
             </ul>
           </nav>
-          <Link className="btn btn-primary nav-cta" to={BOOK}>
-            Get a free quote
+          <Link className="btn btn-primary nav-cta" to="/booking">
+            Book online
           </Link>
           <button className="burger" aria-expanded={open} aria-controls="mobile-nav" aria-label="Menu" onClick={() => setOpen((o) => !o)}>
             <Icon name="menu" />
@@ -75,8 +75,8 @@ function Header({ pathname }: { pathname: string }) {
               {label}
             </Link>
           ))}
-          <Link to={BOOK}>
-            <strong>Get a free quote</strong>
+          <Link to="/booking">
+            <strong>Book online</strong>
           </Link>
         </nav>
       </header>
@@ -239,7 +239,7 @@ export function Layout({ children }: { children: ReactNode }) {
         <a className="btn btn-ghost" href={`tel:${TEL}`} data-sticky>
           <Icon name="phone" size={20} /> Call now
         </a>
-        <Link className="btn btn-primary" to={BOOK}>
+        <Link className="btn btn-primary" to="/booking">
           Book now
         </Link>
       </div>

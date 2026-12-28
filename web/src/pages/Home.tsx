@@ -1,5 +1,6 @@
 import { Link } from "react-router";
 import { BY_SLUG, FAQ, PHONE, SCHEMA_BIZ, SERVICES, TEL, TOP_TOWNS, WORK, faqSchema, townPath } from "../content";
+import { BookingForm } from "../components/BookingForm";
 import { ChatWidget } from "../components/ChatWidget";
 import { Icon } from "../components/Icon";
 import { QuoteForm } from "../components/QuoteForm";
@@ -16,20 +17,20 @@ export default function HomePage() {
         schema={[SCHEMA_BIZ, faqSchema(FAQ)]}
       />
       <section className="hero">
-        <div className="wrap hero-grid">
+        <div className="wrap hero-grid hero-book">
           <div>
             <p className="eyebrow">Property maintenance in Manchester</p>
             <h1>Property maintenance in Manchester, <span>fixed properly.</span></h1>
             <p className="lead">Repairs, upkeep and turnarounds for landlords, letting agents, businesses and homeowners across Greater Manchester. Tell us what needs doing and we quote before we start.</p>
             <div className="cta-row">
-              <a className="btn btn-primary" href="#contact">Get a free quote</a>
+              <a className="btn btn-primary" href="#book">Book an inspection</a>
               <a className="btn btn-ghost" href={`tel:${TEL}`}><Icon name="phone" size={20} /> {PHONE}</a>
             </div>
             <p className="hero-note">One-off repairs or regular maintenance. Both are fine.</p>
           </div>
-          <figure>
-            <img src="/img/work-room.webp" width={640} height={560} alt="A room refreshed by our property maintenance team" />
-          </figure>
+          <div className="hero-card" id="book">
+            <BookingForm idp="hero" />
+          </div>
         </div>
       </section>
 
