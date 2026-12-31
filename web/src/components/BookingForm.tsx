@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { PHONE, TEL } from "../content";
+import { foundVia } from "../attribution";
 
 /** Shown before the portal answers. The portal sets the real price and is what actually charges it. */
 const PRICE = "£140";
@@ -94,7 +95,7 @@ export function BookingForm({ idp }: { idp: string }) {
       const r = await fetch("/api/booking", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...data, source_id: result.token, key: attempt.current }),
+        body: JSON.stringify({ ...data, found_via: foundVia(), source_id: result.token, key: attempt.current }),
       });
       const body = (await r.json().catch(() => ({}))) as { reference?: string; error?: string };
       if (r.ok && body.reference) return setReference(body.reference);
